@@ -107,7 +107,7 @@ The tools are in the bottom right corner, currently there are a total of 6 types
 | <img src="https://github.com/syf20020816/EStylist/blob/main/README/HowToUse/imgs/image-20230623005224310.png"> | 上传JSON模板文件<br />Upload JSON template file              |
 | <img src="https://github.com/syf20020816/EStylist/blob/main/README/HowToUse/imgs/image-20230623005233341.png"> | 下载JSON模板以及HTML文件<br />Download JSON templates and HTML files |
 | <img src="https://github.com/syf20020816/EStylist/blob/main/README/HowToUse/imgs/image-20230623005248274.png"> | 将模板存储到暂存区中，暂存区中的模板不会随着页面切换而消失，但关闭程序会消失<br />Store the template in the temporary storage area. The template in the temporary storage area will not disappear with page switching, but will disappear when the program is closed |
-| ![image-20230623005259709](E:\Rust\try\eStylist\README\HowToUse\imgs\image-20230623005259709.png) | 删除当前模板以及暂存区缓存<br />Delete the current template and temporary storage cache |
+| <img src="https://github.com/syf20020816/EStylist/blob/main/README/HowToUse/imgs/image-20230623005259709.png"> | 删除当前模板以及暂存区缓存<br />Delete the current template and temporary storage cache |
 
 > ❗下载下来的文件将存储到EStylist所在的templates目录下
 >
