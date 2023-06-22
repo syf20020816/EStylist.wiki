@@ -11,7 +11,7 @@
 
 ## What is EStylist
 
-<img src="https://github.com/syf20020816/EStylist/tree/main/public/EStylist.png">
+<img src="https://github.com/syf20020816/EStylist/blob/main/public/EStylist.png">
 
 EStylist的意思是电子邮件设计者。我想知道你是否经常被丑陋的电子邮件所困扰，并想追求电子邮件的布局和风格。你想要像Stream或GitHub那样精致的电子邮件吗？让EStylist帮助您构建精美的电子邮件！
 
@@ -29,7 +29,7 @@ Downloading EStylist is very simple. You can go to Gitee or GitHub to download t
 
 ## Directory Structure
 
-<img src="https://github.com/syf20020816/EStylist/tree/main/README/imgs/image-20230622214506174.png">
+<img src="https://github.com/syf20020816/EStylist/blob/main/README/imgs/image-20230622214506174.png">
 
 ## How To Use EStylist
 
